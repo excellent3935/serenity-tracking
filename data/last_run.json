@@ -105,18 +105,23 @@
       "from": "2026-12-14T15:36:51Z",
       "to": "2026-12-16T13:38:10Z",
       "posts": 11
+    },
+    {
+      "from": "2026-12-16T13:38:11Z",
+      "to": "2026-12-17T14:30:05Z",
+      "posts": 11
     }
   ],
-  "last_post_at": "2026-12-16T13:38:10Z",
+  "last_post_at": "2026-12-17T14:30:05Z",
   "pending_backfill": {
     "from": "2026-05-19",
     "to": "2026-05-29",
     "reason": "X 검색 오류로 미수집"
   },
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "last_run": {
-    "run_date": "2026-12-16",
+    "run_date": "2026-12-17",
     "new_posts": 11,
-    "note": "23:33 예약 실행. 신규 11개(12/15 게시물 없음). STM·IAM·LAES·XFAB·NVTS·ALRIB·AIXA 등은 상위 표에 넣지 않음"
+    "note": "23:33 예약 실행. 신규 11개. STM·WOLF·ANT·RMBS·LSCC·NXP·FTNT·ANET·CSCO 등은 상위 표에 넣지 않음"
   }
 }
