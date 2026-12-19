@@ -110,18 +110,23 @@
       "from": "2026-12-16T13:38:11Z",
       "to": "2026-12-17T14:30:05Z",
       "posts": 11
+    },
+    {
+      "from": "2026-12-17T14:30:06Z",
+      "to": "2026-12-19T03:48:17Z",
+      "posts": 10
     }
   ],
-  "last_post_at": "2026-12-17T14:30:05Z",
+  "last_post_at": "2026-12-19T03:48:17Z",
   "pending_backfill": {
     "from": "2026-05-19",
     "to": "2026-05-29",
     "reason": "X 검색 오류로 미수집"
   },
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-20",
   "last_run": {
-    "run_date": "2026-12-17",
-    "new_posts": 11,
-    "note": "23:33 예약 실행. 신규 11개. STM·WOLF·ANT·RMBS·LSCC·NXP·FTNT·ANET·CSCO 등은 상위 표에 넣지 않음"
+    "run_date": "2026-12-20",
+    "new_posts": 10,
+    "note": "12/18 예약 실행이 X 빈 화면으로 실패해 12/20 수동 재수집. 신규 10개. ANT·HSAI·OUST·MTSI·STM·SMTC·SKHY·AVGO는 상위 표에 넣지 않음"
   }
 }
